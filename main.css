@@ -1,0 +1,178 @@
+/* este archivo es el que le da estilo a todo */
+/* los colores los escogí para que se vea tipo café y cozy */
+
+
+/* ===== VARIABLES DE COLOR ===== */
+/* aquí defino los colores para no repetirlos todo el tiempo */
+:root {
+  --cafe-oscuro: #4a2c2a;
+  --cafe-medio: #7b4f3a;
+  --beige: #f5e6d3;
+  --crema: #fdf6ec;
+  --marrón-claro: #c8a882;
+  --texto-suave: #6b4c3b;
+}
+
+/* ===== GENERAL ===== */
+/* esto aplica a toda la página, fondo crema para que se vea cálido -->*/
+body {
+  background-color: var(--crema);
+  color: var(--cafe-oscuro);
+  font-family: 'Lato', sans-serif;
+  font-weight: 300;
+  margin: 0;
+  padding: 0;
+  line-height: 1.8;
+}
+
+/* ===== ENCABEZADO ===== */
+/* creo que esto centra todo bien */
+header {
+  text-align: center;
+  padding: 60px 20px 40px;
+  background-color: var(--cafe-oscuro);
+  color: var(--crema);
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 600;
+  margin: 10px 0;
+  letter-spacing: 1px;
+}
+
+.subtitulo {
+  font-size: 0.9rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--marrón-claro);
+  margin: 0;
+}
+
+.descripcion {
+  font-size: 1.1rem;
+  color: var(--beige);
+  margin-top: 10px;
+  font-style: italic;
+}
+
+/* ===== BIENVENIDA ===== */
+/* aquí va la parte cozy, tipo nota escrita a mano -->*/
+.bienvenida {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px 40px;
+  background-color: var(--beige);
+  border-left: 4px solid var(--marrón-claro);
+  border-radius: 8px;
+  font-size: 1.05rem;
+  color: var(--texto-suave);
+  /* esto es para que no ocupe todo el ancho de la pantalla jaja */
+  box-sizing: border-box;
+}
+
+/* ===== TARJETAS ===== */
+/* las tres tarjetas van en fila con flexbox -->*/
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap; /* esto es para que en móvil se acomoden abajo */
+  justify-content: center;
+  gap: 24px;
+  padding: 20px 40px 50px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tarjeta {
+  background-color: white;
+  border: 1px solid var(--marrón-claro);
+  border-radius: 16px; /* bordes redondeados para que se vea suave */
+  padding: 30px 24px;
+  width: 240px;
+  text-align: center;
+  /* esto es para que no se vea tan plano -->*/
+  box-shadow: 2px 4px 12px rgba(74, 44, 42, 0.08);
+}
+
+.tarjeta h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: var(--cafe-oscuro);
+  margin: 12px 0 8px;
+}
+
+.tarjeta p {
+  font-size: 0.95rem;
+  color: var(--texto-suave);
+}
+
+.icono {
+  font-size: 2.2rem;
+  margin-bottom: 4px;
+}
+
+/* ===== BOTÓN ===== */
+/* el botón, sencillo con hover para que se note que es clickeable -->*/
+.centro {
+  text-align: center;
+  padding: 10px 0 50px;
+}
+
+.boton {
+  display: inline-block;
+  background-color: var(--cafe-oscuro);
+  color: var(--crema);
+  padding: 14px 36px;
+  border-radius: 50px; /* redondito como botón de app */
+  text-decoration: none;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  transition: background-color 0.3s; /* esto hace el efecto suave al pasar el mouse -->*/
+}
+
+.boton:hover {
+  background-color: var(--cafe-medio);
+}
+
+/* ===== POEMA ===== */
+/* la sección del poema, quiero que se vea como una hoja de papel -->*/
+.poema {
+  max-width: 500px;
+  margin: 0 auto 60px;
+  padding: 40px;
+  background-color: var(--beige);
+  border-radius: 12px;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--cafe-oscuro);
+  line-height: 2;
+}
+
+.comillas {
+  font-size: 4rem;
+  color: var(--marrón-claro);
+  line-height: 0.5;
+  margin-bottom: 20px;
+}
+
+.autor {
+  font-size: 0.85rem;
+  color: var(--texto-suave);
+  margin-top: 20px;
+  font-style: normal;
+  letter-spacing: 1px;
+}
+
+/* ===== FOOTER ===== */
+/* footer sencillo, nada fancy -->*/
+footer {
+  background-color: var(--cafe-oscuro);
+  color: var(--marrón-claro);
+  text-align: center;
+  padding: 24px;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}

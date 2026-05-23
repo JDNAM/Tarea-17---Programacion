@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café entre Poemas</title>
+
+  <!-- aquí va la fuente de google, escogí una que se ve bonita y tranquila -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+
+  <!-- este es el css que genera tailwind (o el mío si no uso tailwind) -->
+  <link href="main.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== ENCABEZADO ===== -->
+  <!-- aquí va el título principal, quiero que se vea acogedor -->
+  <header>
+    <p class="subtitulo">☕ un rincón tranquilo</p>
+    <h1>Café entre Poemas</h1>
+    <p class="descripcion">Un espacio para leer, soñar y tomarte un descanso del mundo.</p>
+  </header>
+
+  <!-- ===== BIENVENIDA ===== -->
+  <!-- esta sección es tipo mensaje de bienvenida, como si fuera una nota en una servilleta -->
+  <section class="bienvenida">
+    <p>
+      Hola, bienvenid@ 🌿<br>
+      Aquí puedes quedarte el tiempo que quieras.<br>
+      No hay prisa. Solo café, palabras y música suave.
+    </p>
+  </section>
+
+  <!-- ===== TARJETAS ===== -->
+  <!-- creo que esto centra todo bien con flexbox -->
+  <section class="tarjetas">
+
+    <!-- tarjeta 1: café -->
+    <div class="tarjeta">
+      <div class="icono">☕</div>
+      <h2>Café</h2>
+      <!-- aquí va el texto de cada tarjeta, sencillo pero bonito -->
+      <p>Un café caliente para acompañar tus pensamientos. Sin azúcar, sin prisa.</p>
+    </div>
+
+    <!-- tarjeta 2: poemas -->
+    <div class="tarjeta">
+      <div class="icono">📖</div>
+      <h2>Poemas</h2>
+      <p>Palabras que se quedan contigo. Pequeños poemas para los momentos tranquilos.</p>
+    </div>
+
+    <!-- tarjeta 3: música lofi -->
+    <!-- esto es para que no se vea tan plano jaja -->
+    <div class="tarjeta">
+      <div class="icono">🎵</div>
+      <h2>Música Lofi</h2>
+      <p>Beats tranquilos para estudiar, leer o simplemente existir sin pensar mucho.</p>
+    </div>
+
+  </section>
+
+  <!-- ===== BOTÓN ===== -->
+  <!-- el botón principal, quiero que se vea simple pero que llame la atención -->
+  <section class="centro">
+    <a href="#poema" class="boton">Leer un poema</a>
+  </section>
+
+  <!-- ===== POEMA ===== -->
+  <!-- aquí va el poema que aparece cuando haces clic en el botón (o simplemente está ahí) -->
+  <section class="poema" id="poema">
+    <p class="comillas">"</p>
+    <p>
+      A veces el silencio<br>
+      sabe más a café<br>
+      que cualquier conversación.<br>
+      <br>
+      Y en ese silencio<br>
+      caben todas las palabras<br>
+      que nunca dije.
+    </p>
+    <p class="autor">— anónimo, probablemente</p>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <!-- el footer, sencillo nada más para cerrar la página -->
+  <footer>
+    <p>hecho con ☕ y mucho copy-paste · 2026</p>
+  </footer>
+
+</body>
+</html>
